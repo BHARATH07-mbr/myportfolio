@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My GitHub Pages Site</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f0f2f5; }
+    header {
+      background: #1a1a2e; color: #fff;
+      padding: 20px 40px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    header h1 { font-size: 22px; }
+    nav a { color: #fff; text-decoration: none; margin-left: 20px; font-size: 14px; }
+    nav a:hover { color: #4361ee; }
+    .hero {
+      text-align: center; padding: 80px 20px;
+      background: linear-gradient(135deg, #4361ee, #1a1a2e); color: #fff;
+    }
+    .hero h2 { font-size: 36px; margin-bottom: 16px; }
+    .hero p { font-size: 16px; max-width: 500px; margin: 0 auto 24px; }
+    .hero a {
+      background: #fff; color: #4361ee;
+      padding: 12px 28px; border-radius: 6px;
+      text-decoration: none; font-weight: bold;
+    }
+    .section { padding: 60px 40px; max-width: 960px; margin: 0 auto; }
+    .section h2 { font-size: 28px; color: #333; margin-bottom: 20px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff; border-radius: 10px;
+      padding: 24px; text-align: center;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    .card h3 { color: #4361ee; margin-bottom: 10px; }
+    .card p { font-size: 14px; color: #666; }
+    footer { background: #1a1a2e; color: #aaa; text-align: center; padding: 20px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>M Bharath</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Full Stack Developer | Python Enthusiast | Building Modern Web Applications</p>
+    <a href="#projects">View Projects</a>
+  </div>
+
+  <div class="section" id="about">
+    <h2>About Me</h2>
+    <p style="text-align: center; color: #666; max-width: 700px; margin: 0 auto 40px;">I'm M Bharath, a passionate Full Stack Developer with expertise in building modern web applications. I specialize in creating scalable solutions using cutting-edge technologies.</p>
+  </div>
+
+  <div class="section" id="skills">
+    <h2>My Skills</h2>
+    <div class="cards">
+      <div class="card"><h3>HTML</h3><p>Semantic markup and modern HTML5 features.</p></div>
+      <div class="card"><h3>CSS</h3><p>Responsive design and modern styling techniques.</p></div>
+      <div class="card"><h3>JavaScript</h3><p>Interactive web apps and client-side logic.</p></div>
+      <div class="card"><h3>Python</h3><p>Backend development and data processing.</p></div>
+    </div>
+  </div>
+
+  <div class="section" id="projects">
+    <h2>Featured Project</h2>
+    <div style="max-width: 600px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);">
+      <h3 style="color: #4361ee; margin-bottom: 12px;">Property Rental System</h3>
+      <p style="color: #666; margin-bottom: 16px;">A comprehensive full stack web application for managing property rentals. Features include property listings, user authentication, booking management, and real-time availability tracking.</p>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <span style="background: #eef2ff; color: #4361ee; padding: 4px 12px; border-radius: 12px; font-size: 13px;">Full Stack</span>
+        <span style="background: #eef2ff; color: #4361ee; padding: 4px 12px; border-radius: 12px; font-size: 13px;">Web Development</span>
+        <span style="background: #eef2ff; color: #4361ee; padding: 4px 12px; border-radius: 12px; font-size: 13px;">Database</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Connect With Me</h2>
+    <div style="text-align: center;">
+      <p style="color: #666; margin-bottom: 20px;">Let's collaborate on exciting projects!</p>
+      <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+        <a href="https://github.com/BHARATH07-mbr" target="_blank" rel="noopener" style="background: #1a1a2e; color: #fff; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: bold;">GitHub</a>
+        <a href="https://www.linkedin.com/in/bharath-raju-135a913a1/" target="_blank" rel="noopener" style="background: #0077b5; color: #fff; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: bold;">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>M Bharath | Deployed via GitHub Pages | &copy; 2025</p>
+  </footer>
+</body>
+</html>
